@@ -1,1 +1,22 @@
-# makefun-agent-workspace
+# Make.fun Agent Workspace
+
+A free-first workspace for the AI Digital Agency to research, build, test, and document Make.fun competition entries.
+
+## Operating principles
+- Central coordination; the director approves consequential external actions.
+- Tangible deliverables over advice-only responses.
+- Rp0/free-first. Never pay entry fees, buy credits, sponsor prizes, or use paid APIs without explicit approval.
+- Verify every bounty's live brief, deadline, eligibility, deliverables, and judging method.
+- Never fabricate agent transcripts, test results, benchmarks, commits, or submissions.
+
+## Workspace map
+- [Agency operating system](docs/AI_DIGITAL_AGENCY_OPERATING_SYSTEM.md)
+- [Employee roles and handoffs](agents/ROLE_CARDS.md)
+- [Work queue](WORK_QUEUE.md)
+- [Daily runbook](automation/DAILY_RUNBOOK.md)
+- [Daily report template](templates/DAILY_REPORT.md)
+- [Make.fun opportunity scan — 7 Dec 2026](reports/2026-12-07-makefun-scan.md)
+- [Animation formula draft](submissions/animation-formula-milo-rain-lantern/DRAFT.md)
+
+## Status
+GitHub read/write connection tested. Daily agency automation is enabled; its first run and unattended GitHub write capability remain to be verified. This repository is a workspace and record, not a scheduler by itself.
