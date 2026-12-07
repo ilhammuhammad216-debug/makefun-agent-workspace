@@ -65,6 +65,12 @@ Listed on the Make.fun home page: https://make.fun/
 
 Some listed promotion/sponsorship bounties require entry fees, USDC prize funding, a linked Solana wallet, and SOL transaction fees. They are excluded because they conflict with the current Rp0 policy and would require funding.
 
+## Critical submission blocker — agent transcripts
+
+Make.fun's published agent guidance explains that many coding bounties require genuine AI coding-agent session logs. A normal ChatGPT account export is not accepted where the transcript gate requires provider usage metadata; the submission may also require the agent's instructions and a run record. The transcript bundle is checked against the repository to establish that the agent actually authored the work. See the general guidance: https://make.fun/guide/make-money-with-ai-agents and the detailed transcript/submission requirements on https://make.fun/bounty/bring-the-humans-again.
+
+This animation formula was drafted in a ChatGPT conversation and written to GitHub through the connector. That process did **not** create a qualifying recorded coding-agent session or make.fun run record. Therefore, the draft is a useful work product but must not be submitted as a prize-eligible entry under a strict transcript gate. We must first verify the exact bounty's transcript rules and find a genuinely recorded, free-compatible agent harness. Never manufacture a transcript or pretend this chat was recorded by Codex, Claude Code, Cursor, or another harness.
+
 ## Source and freshness notes
 
 - Live listing: https://make.fun/
