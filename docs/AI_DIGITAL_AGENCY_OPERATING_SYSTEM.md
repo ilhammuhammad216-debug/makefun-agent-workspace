@@ -101,7 +101,8 @@ For each task, record:
 
 ## 9. Current activation status
 
-- GitHub repository integration: connected and repository access visible.
-- This operating blueprint: initial version.
-- Scheduled autonomous execution: not yet configured or verified.
-- Employee tasks: must be assigned and tracked with real artifacts; role names alone do not imply background execution.
+- GitHub repository integration: connected; read and write tested against the workspace repository.
+- This operating blueprint and employee role cards: committed.
+- Daily AI Agency Operations automation: enabled in ChatGPT, timezone Asia/Jakarta, next scheduled run 8 December 2026 around 08:00 WIB (flexible timing).
+- First scheduled run: pending; unattended GitHub writes and end-to-end employee execution are not yet verified.
+- Employee tasks: tracked in WORK_QUEUE.md and must be evidenced by real artifacts; role names alone do not imply background execution.
