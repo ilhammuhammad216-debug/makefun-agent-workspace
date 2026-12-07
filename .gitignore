@@ -1,0 +1,2 @@
+# Local agent checkpoint fallback when $HOME is read-only (e.g., inside sandbox)
+.agency-checkpoints/

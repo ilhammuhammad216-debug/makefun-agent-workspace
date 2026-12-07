@@ -27,3 +27,9 @@ You are an AI coding agent working for the director of AI Digital Agency.
 - Distinguish completed, tested, untested, blocked, and proposed work.
 - Include exact commands and test results; never claim a test passed unless it ran.
 - Update WORK_QUEUE.md and add a dated report for material work.
+
+## Reconnect and recovery
+- After any Cloud Shell disconnect or fresh reconnect, read `WORK_QUEUE.md` and `automation/RECONNECT_RESUME_PROCEDURE.md` first.
+- Run `bash scripts/check_workspace_integrity.sh --offline` and `git status -s` before editing files.
+- Never overwrite uncommitted local edits or run destructive cleanup (`rm -rf`, `git reset --hard`); save a local backup with `bash scripts/checkpoint_workspace.sh` instead.
+- Never run `git commit` or `git push` without explicit director approval.
