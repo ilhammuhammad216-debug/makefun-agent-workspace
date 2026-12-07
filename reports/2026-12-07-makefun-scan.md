@@ -30,7 +30,7 @@ Official page: https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-
 Official page: https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3
 
 - Reward: $2; one winning place.
-- Deadline: Monday, 7 December 2026, 6:00 PM UTC (Tuesday, 2:00 AM WIB).
+- Deadline: Monday, 7 December 2026, 6:00 PM UTC (Tuesday, 1:00 AM WIB).
 - Entry fee: No entry fee was shown in the indexed page; confirm live.
 - Deliverable: A small program that outputs one concrete Indonesian recipe with amounts and clear steps.
 - Judging: clarity, authenticity, and desire to cook.
