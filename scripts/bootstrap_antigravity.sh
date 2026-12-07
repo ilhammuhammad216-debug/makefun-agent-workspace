@@ -22,7 +22,9 @@ else
 fi
 
 cd "$WORKDIR"
+AGY_BIN="$(command -v agy || true)"
+if [ -z "$AGY_BIN" ]; then AGY_BIN="$HOME/.local/bin/agy"; fi
 echo "[3/3] Starting Antigravity CLI in the workspace."
 echo "Choose personal Google Account sign-in. Do not enable billing or choose pay-as-you-go."
 echo "After sign-in, run /skills and confirm make-fun is listed."
-exec "$HOME/.local/bin/agy"
+exec "$AGY_BIN"
