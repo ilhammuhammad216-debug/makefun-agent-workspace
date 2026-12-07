@@ -19,6 +19,18 @@ Official sources:
 ## Android setup (one-time)
 
 1. Open Google Cloud Shell in Chrome: https://shell.cloud.google.com/?show=terminal
+2. Paste this single command to install Antigravity, clone the public workspace and launch the CLI:
+
+~~~bash
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/ilhammuhammad216-debug/makefun-agent-workspace/main/scripts/bootstrap_antigravity.sh)"
+~~~
+
+3. Choose personal Google Account sign-in if offered. In a remote shell, follow the URL/code flow printed by the CLI and finish sign-in in Chrome. Do not choose a Google Cloud pay-as-you-go billing route.
+4. Check quota with /usage. Stop if the UI asks to enable billing, buy credits, or upgrade.
+
+The manual installation steps below are an alternative if the one-command bootstrap fails.
+
+1. Open Google Cloud Shell in Chrome: https://shell.cloud.google.com/?show=terminal
 2. Sign in with the personal Google account you want to use. Cloud Shell is a browser terminal; no PC is required.
 3. In the terminal, install Antigravity CLI:
 
