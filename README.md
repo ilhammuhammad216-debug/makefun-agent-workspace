@@ -19,6 +19,7 @@ A free-first workspace for the AI Digital Agency to research, build, test, and d
 - [Make.fun agent skill](.agents/skills/make-fun/SKILL.md)
 - [Persistent agent rules](AGENTS.md)
 - [Coding-agent harness research — 7 Dec 2026](reports/2026-12-07-agent-harness-research.md)
+- [Daily director report — 7 Dec 2026](reports/2026-12-07-daily-director-report.md)
 - [Make.fun opportunity scan — 7 Dec 2026](reports/2026-12-07-makefun-scan.md)
 - [Animation formula draft](submissions/animation-formula-milo-rain-lantern/DRAFT.md)
 
