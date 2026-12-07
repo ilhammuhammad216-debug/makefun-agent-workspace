@@ -28,24 +28,14 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/ilhammuhammad216-debug/m
 3. Choose personal Google Account sign-in if offered. In a remote shell, follow the URL/code flow printed by the CLI and finish sign-in in Chrome. Do not choose a Google Cloud pay-as-you-go billing route.
 4. Check quota with /usage. Stop if the UI asks to enable billing, buy credits, or upgrade.
 
-The manual installation steps below are an alternative if the one-command bootstrap fails.
-
-1. Open Google Cloud Shell in Chrome: https://shell.cloud.google.com/?show=terminal
-2. Sign in with the personal Google account you want to use. Cloud Shell is a browser terminal; no PC is required.
-3. In the terminal, install Antigravity CLI:
+If the one-command bootstrap fails, open Cloud Shell again, run the official installer command below, then run agy:
 
 ~~~bash
 curl -fsSL https://antigravity.google/cli/install.sh | bash
-~~~
-
-4. Start it:
-
-~~~bash
 agy
 ~~~
 
-5. Choose personal Google Account sign-in if offered. In a remote shell, follow the URL/code flow printed by the CLI and finish sign-in in Chrome. Do not choose a Google Cloud pay-as-you-go billing route.
-6. Check quota with /usage. Stop if the UI asks to enable billing, buy credits, or upgrade.
+Choose personal Google Account sign-in. In a remote shell, follow the URL/code flow printed by the CLI and finish sign-in in Chrome. Do not choose a Google Cloud pay-as-you-go billing route. Check quota with /usage; stop if the UI asks to enable billing, buy credits, or upgrade.
 
 ## Connect the public workspace repository
 
