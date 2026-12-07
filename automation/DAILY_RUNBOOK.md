@@ -29,4 +29,4 @@ This is the daily operating procedure. It is not an active scheduler by itself.
 4. Carry unfinished work forward with a clear next action.
 
 ## Automation reality check
-A repository, role prompt, or daily checklist does not create a running agent or scheduled job. Automation is active only after a scheduler has been configured, permissions reviewed, and a test execution verified. Report that state honestly.
+A daily **AI Agency Daily Operations** automation is already configured and enabled in ChatGPT with the `Asia/Jakarta` timezone. Its next scheduled run is 8 December 2026 at approximately 08:00 WIB (flexible timing). A separate GADGETORY daily trends automation also exists. The first run of the agency automation is still pending, so its output quality and unattended GitHub write capability have not yet been verified. Do not describe it as a fully autonomous employee team until those tests pass.
